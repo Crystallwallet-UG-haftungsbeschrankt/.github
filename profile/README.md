@@ -21,4 +21,4 @@ Wir entwickeln BitNeryvo als Bitcoin-Signiergerät zum Selbstbau. [Wallet nachba
 
 ## Contact
 
-[Hackaday.io — TEDDYSOLUTIONS](https://hackaday.io/TEDDYSOLUTIONS)
+[BitNeryvo project website](https://crystallwalletug.com/bitneryvo/) · [Company details / Impressum](https://crystallwalletug.com/impressum/) · [Hackaday.io — TEDDYSOLUTIONS](https://hackaday.io/TEDDYSOLUTIONS)
