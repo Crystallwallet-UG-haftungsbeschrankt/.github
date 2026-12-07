@@ -18,3 +18,7 @@ For a new module, check the [installation status](https://github.com/Crystallwal
 ## Deutsch
 
 Wir entwickeln BitNeryvo als Bitcoin-Signiergerät zum Selbstbau. [Wallet nachbauen](https://github.com/Crystallwallet-UG-haftungsbeschrankt/BitNeryvo/blob/main/docs/HARDWARE.md) · [RC5-Firmware bauen](https://github.com/Crystallwallet-UG-haftungsbeschrankt/BitNeryvo/blob/main/docs/BUILD.md) · [RC5-Sicherheitsbericht lesen](https://github.com/Crystallwallet-UG-haftungsbeschrankt/BitNeryvo/blob/main/docs/RC5_SECURITY_REPORT.de.md) · [RC5 in Issue #6 prüfen](https://github.com/Crystallwallet-UG-haftungsbeschrankt/BitNeryvo/issues/6)
+
+## Contact
+
+[Hackaday.io — TEDDYSOLUTIONS](https://hackaday.io/TEDDYSOLUTIONS)
